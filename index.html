@@ -1,32 +1,69 @@
 <!DOCTYPE html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mainul Islam Tasin</title>
 <meta name="description" content="Mainul Islam Tasin, final-year BSc Computing Systems student at Ulster University, looking for a placement or graduate job in software engineering, cloud or cybersecurity.">
 <meta property="og:title" content="Mainul Islam Tasin"><meta property="og:description" content="Mainul Islam Tasin, final-year BSc Computing Systems student at Ulster University, looking for a placement or graduate job in software engineering, cloud or cybersecurity."><meta property="og:type" content="website"><meta property="og:url" content="https://mainulislam.dev/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ebe8df'/%3E%3Ctext x='16' y='25' font-family='Georgia,serif' font-weight='900' font-size='24' text-anchor='middle' fill='%23141414'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2318181b'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-weight='700' font-size='15' text-anchor='middle' fill='%23fafaf9'%3EMT%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script>try{if(sessionStorage.getItem("seen"))document.documentElement.classList.add("seen");sessionStorage.setItem("seen","1")}catch(e){}</script>
-</head><body><a class="skip" href="#main">Skip to content</a><div class="page">
-<header class="masthead"><a class="nameplate" href="index.html">Mainul Islam Tasin</a>
-<div class="dateline"><span>High Wycombe, England</span><span>Class of 2027</span><span id="today">Portfolio</span></div>
-<nav class="nav" aria-label="Sections"><a href="index.html" aria-current="page">Front page</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
-<div class="ticker" aria-hidden="true"><div><span>Seeking a placement or graduate job starting 2027 <i>&#9670;</i></span><span>Software engineering <i>&#9670;</i></span><span>Cloud computing <i>&#9670;</i></span><span>Cybersecurity <i>&#9670;</i></span><span>Based in High Wycombe, open to London and the South East <i>&#9670;</i></span><span>Seeking a placement or graduate job starting 2027 <i>&#9670;</i></span><span>Software engineering <i>&#9670;</i></span><span>Cloud computing <i>&#9670;</i></span><span>Cybersecurity <i>&#9670;</i></span><span>Based in High Wycombe, open to London and the South East <i>&#9670;</i></span></div></div></header>
+</head>
+<body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap bar"><a class="brand" href="index.html"><span class="mark">MT</span><span class="full">Mainul Islam Tasin</span><span class="short">Mainul Tasin</span></a>
+<nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
 <main id="main">
-<section class="lead split"><div><p class="kicker">Front page</p><h1>Computing student seeks placement</h1>
-<p class="deck">Final-year BSc Computing Systems student at Ulster University wants a placement or graduate job starting in 2027, in software engineering, cloud computing or cybersecurity.</p>
-<p class="more"><a href="about.html">Read the full story</a></p></div>
-<aside class="box wanted"><p class="kicker">Classified</p><h2>Wanted</h2>
-<p>Placement, internship or graduate job starting in 2027. Software engineering, cloud computing or cybersecurity. London or the South East.</p>
-<p class="apply"><a href="mailto:mainultasin07@gmail.com">Apply by email</a></p></aside></section>
-<section><h2 class="label">Latest projects</h2>
-<div class="front">
-<article class="story feature"><p class="kicker">Security</p><h3><a href="log-sentinel.html">A log reader that spots the attack</a></h3>
-<p class="deck-sm">A Python tool that reads SSH and web server logs and reports brute-force logins, password spraying, guessed passwords and scanning, each mapped to MITRE ATT&amp;CK.</p><p>Each rule slides a time window over the traffic from one IP address, so five failed logins in thirty seconds are flagged and five spread over a day are not. Every finding carries a severity and a MITRE ATT&amp;CK technique.</p><ul class="tags"><li>Python</li><li>FastAPI</li><li>Docker</li><li>pytest</li><li>MITRE ATT&amp;CK</li></ul>
-<p class="links"><a href="log-sentinel.html">Read the story</a><a href="https://github.com/Mainul009/log-sentinel">Code on GitHub</a></p></article>
-<div class="side"><article class="story"><p class="kicker">Back end</p><h3><a href="weather-tracker-api.html">Weather forecasts get an API of their own</a></h3><p>A REST API in Python, Flask and MongoDB that tracks forecasts for 38 cities and checks them against the weather people actually saw.</p></article><article class="story"><p class="kicker">Security</p><h3><a href="packet-analyser-visualiser.html">Reading network traffic, then drawing it</a></h3><p>A Python tool that reads captured network traffic, works out who is talking to whom and flags packets that look out of place.</p></article><article class="story"><p class="kicker">Web</p><h3><a href="authentication.html">Login and registration, built with Laravel</a></h3><p>A Laravel application with registration, login, logout, hashed passwords and routes only signed-in users can reach.</p></article><article class="story"><p class="kicker">Data</p><h3><a href="r-data-dashboard.html">A dashboard for data, written in R</a></h3><p>An interactive Shiny dashboard for loading a CSV, cleaning it and exploring it through charts that update as the filters change.</p></article></div></div></section>
-<section><h2 class="label">Skills in brief</h2><dl class="stack"><dt>Languages</dt><dd>Python, PHP, R, JavaScript, SQL</dd><dt>Back end</dt><dd>Flask, FastAPI, Laravel, REST APIs, JWT authentication</dd><dt>Data</dt><dd>MongoDB (aggregation, geospatial and TTL indexes), SQLite, pandas, R Shiny</dd><dt>Security</dt><dd>Log-based attack detection mapped to MITRE ATT&amp;CK, packet analysis with Scapy, password hashing, role-based access</dd><dt>Tooling</dt><dd>Git, GitHub Actions, Docker, pytest, Postman, Vite</dd></dl></section>
+<section class="hero wrap">
+<div class="hero-copy reveal">
+<p class="status"><span class="dot"></span>Open to 2027 placements and graduate roles</p>
+<h1>Computing student building secure back&#8209;end software.</h1>
+<p class="lede">I'm in my final year at Ulster University, graduating June 2027. I build Python APIs and security tools, and I'm looking for a role in software engineering, cloud or cybersecurity in London or the South East.</p>
+<div class="actions"><a class="btn primary" href="projects.html">View projects</a><a class="btn" href="mailto:mainultasin07@gmail.com">Get in touch</a></div>
+</div>
+<figure class="term reveal" aria-label="Log Sentinel output on sample logs">
+<div class="term-bar"><span></span><span></span><span></span><em>logsentinel</em></div>
+<pre><span class="p">$</span> logsentinel auth.log access.log
+<span class="dim">513 events &middot; 8 findings &middot; MITRE ATT&amp;CK</span>
+
+<span class="sev hi">HIGH</span> Login after 6 failures   <span class="dim">T1078</span>
+<span class="sev md">MED </span> SSH brute force, 40 tries <span class="dim">T1110.001</span>
+<span class="sev md">MED </span> Password spray, 10 users  <span class="dim">T1110.003</span>
+<span class="sev md">MED </span> Directory scanning        <span class="dim">T1595.003</span>
+<span class="sev lo">LOW </span> sqlmap in User-Agent      <span class="dim">T1595.002</span><span class="caret"></span></pre>
+</figure>
+</section>
+
+<section class="wrap section">
+<div class="section-head"><h2>Featured project</h2><a class="text-link" href="projects.html">All projects <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<article class="feature reveal">
+<div><p class="eyebrow">Security</p><h3>Log Sentinel</h3><p class="lede-sm">A Python tool that reads SSH and web server logs and reports brute-force logins, password spraying, guessed passwords and scanning, each mapped to MITRE ATT&amp;CK.</p>
+<p class="muted">Each rule slides a time window over the traffic from one IP address, so five failed logins in thirty seconds are flagged and five spread over a day are not. Every finding carries a severity and a MITRE ATT&amp;CK technique.</p><ul class="tags"><li>Python</li><li>FastAPI</li><li>Docker</li><li>pytest</li><li>MITRE ATT&amp;CK</li></ul>
+<div class="actions"><a class="btn primary" href="log-sentinel.html">Read case study</a><a class="btn" href="https://github.com/Mainul009/log-sentinel"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.83-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg> Source</a></div></div>
+<dl class="facts"><div><dt>Detects</dt><dd>Brute force, password spraying, success after failures, web scanning, scanner tools</dd></div><div><dt>Runs as</dt><dd>CLI, REST API, Docker container</dd></div><div><dt>Tests</dt><dd>20 pytest tests, Ruff linting</dd></div></dl>
+</article>
+</section>
+
+<section class="wrap section">
+<div class="section-head"><h2>More projects</h2></div>
+<div class="rows"><article class="row reveal" style="--i:0"><a class="row-link" href="weather-tracker-api.html">
+<div class="row-main"><p class="eyebrow">Back end</p><h3>Weather Tracker API</h3><p class="muted">REST API with JWT auth and MongoDB analytics</p></div>
+<div class="row-side"><ul class="tags"><li>Python</li><li>Flask</li><li>MongoDB</li><li>JWT</li></ul><span class="go">Case study <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a></article><article class="row reveal" style="--i:1"><a class="row-link" href="packet-analyser-visualiser.html">
+<div class="row-main"><p class="eyebrow">Security</p><h3>Packet Analyser</h3><p class="muted">Network capture analysis and charts with Scapy</p></div>
+<div class="row-side"><ul class="tags"><li>Python</li><li>Scapy</li><li>pandas</li><li>NumPy</li></ul><span class="go">Case study <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a></article><article class="row reveal" style="--i:2"><a class="row-link" href="authentication.html">
+<div class="row-main"><p class="eyebrow">Web</p><h3>Laravel Authentication</h3><p class="muted">Registration, login and protected routes</p></div>
+<div class="row-side"><ul class="tags"><li>PHP</li><li>Laravel</li><li>Blade</li><li>SQLite</li></ul><span class="go">Case study <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a></article><article class="row reveal" style="--i:3"><a class="row-link" href="r-data-dashboard.html">
+<div class="row-main"><p class="eyebrow">Data</p><h3>R Data Dashboard</h3><p class="muted">Interactive data exploration in Shiny</p></div>
+<div class="row-side"><ul class="tags"><li>R</li><li>Shiny</li><li>ggplot2</li><li>dplyr</li></ul><span class="go">Case study <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a></article></div>
+</section>
+
+<section class="wrap section">
+<div class="section-head"><h2>Skills</h2></div>
+<dl class="skills reveal"><div><dt>Languages</dt><dd>Python, PHP, R, JavaScript, SQL</dd></div><div><dt>Back end</dt><dd>Flask, FastAPI, Laravel, REST APIs, JWT authentication</dd></div><div><dt>Data</dt><dd>MongoDB (aggregation, geospatial and TTL indexes), SQLite, pandas, R Shiny</dd></div><div><dt>Security</dt><dd>Log-based attack detection mapped to MITRE ATT&amp;CK, packet analysis with Scapy, password hashing, role-based access</dd></div><div><dt>Tooling</dt><dd>Git, GitHub Actions, Docker, pytest, Postman, Vite</dd></div></dl>
+</section>
+
+<section class="wrap section">
+<div class="cta reveal"><div><h2>Hiring for 2027?</h2><p class="muted">Placement, internship or graduate role in software engineering, cloud or cybersecurity.</p></div>
+<a class="btn primary" href="mailto:mainultasin07@gmail.com">mainultasin07@gmail.com</a></div>
+</section>
 </main>
-<footer class="foot"><span>&copy; 2026 Mainul Islam Tasin</span><span><a href="mailto:mainultasin07@gmail.com">Email</a><a href="https://github.com/Mainul009">GitHub</a><a href="https://www.linkedin.com/in/mainul-islam-tasin-849072361">LinkedIn</a></span></footer>
-</div><script src="script.js"></script></body></html>
+<footer class="foot"><div class="wrap foot-in"><p>&copy; 2026 Mainul Islam Tasin. High Wycombe, England.</p>
+<p class="foot-links"><a href="mailto:mainultasin07@gmail.com">Email</a><a href="https://github.com/Mainul009">GitHub</a><a href="https://www.linkedin.com/in/mainul-islam-tasin-849072361">LinkedIn</a></p></div></footer>
+</body></html>
