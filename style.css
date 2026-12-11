@@ -117,7 +117,7 @@ p{margin:0}
 .contact a{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;font-size:1.15rem;font-weight:500;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
 .contact a:hover{color:var(--accent)}
 
-.foot{margin-top:5rem;border-top:1px solid var(--line)}
+.foot{margin-top:5rem}
 .foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem 1.5rem;padding-top:1.5rem;padding-bottom:2rem;font-size:.9rem;color:var(--muted)}
 .foot-links{display:flex;gap:1.25rem}
 .foot-links a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
@@ -159,14 +159,20 @@ p{margin:0}
 @media (max-width:30rem){.brand .short{display:inline}}
 @media (max-width:22rem){.top nav{gap:0}.top nav a{padding:.5rem .35rem}}
 
-/* sea scene */
-.sea{position:relative;height:clamp(170px,24vw,300px);overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.sea svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.sea .wv{animation:drift var(--d) linear infinite;will-change:transform}
-.sea .boat{transform-box:fill-box;transform-origin:50% 80%;animation:bob 5.5s ease-in-out infinite}
-.sea .boat-wrap{animation:sail 60s ease-in-out infinite alternate}
-.sea .birds{animation:glide 14s ease-in-out infinite alternate}
+/* background sea scene */
+body{background:#f1ebdf}
+.scene{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.scene svg{width:100%;height:100%;display:block}
+.scene .wv{animation:drift var(--d) linear infinite;will-change:transform}
+.scene .boat{transform-box:fill-box;transform-origin:50% 80%;animation:bob 5.5s ease-in-out infinite}
+.scene .boat-wrap{animation:sail 60s ease-in-out infinite alternate}
+.scene .birds{animation:glide 14s ease-in-out infinite alternate}
 @keyframes drift{to{transform:translateX(-1200px)}}
 @keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(7px) rotate(3.5deg)}}
 @keyframes sail{from{transform:translate(500px,184px)}to{transform:translate(660px,184px)}}
 @keyframes glide{to{transform:translate(40px,-8px)}}
+/* content sits on a paper sheet over the scene */
+main{max-width:76rem;margin:1.5rem auto 0;background:rgba(250,250,249,.96);border:1px solid rgba(228,228,231,.9);border-radius:24px;padding-bottom:3rem;box-shadow:0 30px 60px -40px rgba(15,47,82,.35)}
+.foot{max-width:76rem;margin:1rem auto 32vh;background:rgba(250,250,249,.96);border:1px solid rgba(228,228,231,.9);border-radius:18px}
+.top{background:rgba(250,250,249,.88)}
+@media (max-width:48rem){main{margin:.75rem .5rem 0;border-radius:18px}.foot{margin:.75rem .5rem 28vh;border-radius:14px}}
